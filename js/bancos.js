@@ -3242,5 +3242,15 @@ c) Alternativa C
 d) Alternativa D
 e) Alternativa E
 (Respuesta: a)
+  `,
+
+  "Ejemplo4 - Agrega tu banco": `
+1. Esta es una pregunta de ejemplo. Reemplaza este banco por tus propias preguntas.
+a) Alternativa A
+b) Alternativa B
+c) Alternativa C
+d) Alternativa D
+e) Alternativa E
+(Respuesta: a)
   `
 };
