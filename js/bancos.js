@@ -3225,7 +3225,809 @@ e) lealtad
 `,
 
   "Antónimos": `
-1. Faltan preguntas.
+01. AVERSIÓN
+a) versión
+b) animadversión
+c) proximidad
+d) atracción
+e) amor
+(Respuesta: d)
+
+02. OPTAR
+a) alternar
+b) proponer
+c) conceder
+d) dudar
+e) decidir
+(Respuesta: d)
+
+03. IMPERTÉRRITO
+a) sereno
+b) jovial
+c) feliz
+d) alterado
+e) dispuesto
+(Respuesta: d)
+
+04. EMBAUCADOR
+a) engaño
+b) verídico
+c) realista
+d) ingenio
+e) probo
+(Respuesta: e)
+
+05. QUEDO
+a) rápido
+b) estridente
+c) duro
+d) alto
+e) inactivo
+(Respuesta: a)
+
+06. REMANSO
+a) rápido
+b) lento
+c) alboroto
+d) recreo
+e) bulia
+(Respuesta: a)
+
+07. EXÁNIME
+a) nimio
+b) desanimado
+c) exhausto
+d) vivo
+e) exaltado
+(Respuesta: d)
+
+08. CONECTADO
+a) desinformado
+b) interrelacionado
+c) enchufado
+d) olvidado
+e) desvinculado
+(Respuesta: e)
+
+09. APATÍA
+a) empatía
+b) alegría
+c) simpatía
+d) voluntad
+e) entusiasmo
+(Respuesta: d)
+
+10. MITIGAR
+a) enardecer
+b) omitir
+c) amotinar
+d) contener
+e) irritable
+(Respuesta: a)
+
+11. FOMENTAR
+a) retirar
+b) ignorar
+c) desfinanciar
+d) desalentar
+e) desmejorar
+(Respuesta: d)
+
+12. ENTERO
+a) fracción
+b) parcialmente
+c) desmenuzado
+d) incompleto
+e) fragmento
+(Respuesta: a)
+
+13. CELO
+a) solicitud
+b) indiferente
+c) asiduidad
+d) negligencia
+e) aburrimiento
+(Respuesta: d)
+
+14. FINGIDO
+a) educado
+b) convenido
+c) sincero
+d) sencillez
+e) franqueza
+(Respuesta: c)
+
+15. OBVIAR
+a) sobrentender
+b) considerar
+c) explicar
+d) exponer
+e) explicitar
+(Respuesta: b)
+
+16. PATENTE
+a) descubierto
+b) manifiesto
+c) latente
+d) expuesto
+e) oscurantismo
+(Respuesta: c)
+
+17. LUCIDEZ
+a) nubosidad
+b) borrón
+c) obnubilación
+d) alteración
+e) desequilibrio
+(Respuesta: c)
+
+18. MEZQUINO
+a) bueno
+b) filántropo
+c) prodigioso
+d) vil
+e) dádiva
+(Respuesta: e)
+
+19. REPUDIABLE
+a) querencia
+b) adorable
+c) aprensible
+d) deseable
+e) estimado
+(Respuesta: d)
+
+20. AFECTACIÓN
+a) natural
+b) énfasis
+c) humilde
+d) sencillez
+e) salud
+(Respuesta: d)
+
+21. PERFECTO
+a) irregular
+b) incompleto
+c) perfectible
+d) mediocre
+e) regular
+(Respuesta: c)
+
+22. ENVANECIDO
+a) soberbio
+b) humilde
+c) vanidoso
+d) importante
+e) recatado
+(Respuesta: b)
+
+23. IMPUNE
+a) puntual
+b) castigado
+c) pundonoroso
+d) intratable
+e) amordazado
+(Respuesta: b)
+
+24. ENJUTO
+a) fornido
+b) gordura
+c) flacidez
+d) separado
+e) alto
+(Respuesta: a)
+
+25. DISEMINAR
+a) esparcir
+b) reunir
+c) sembrar
+d) concentrado
+e) retornar
+(Respuesta: b)
+
+26. SILVESTRE
+a) feroz
+b) urbano
+c) cultivado
+d) complejo
+e) sofisticado
+(Respuesta: c)
+
+27. APETECIBLE
+a) repugnante
+b) sucio
+c) horripilante
+d) estrafalario
+e) inapetente
+(Respuesta: e)
+
+28. SUERTE
+a) azar
+b) pena
+c) temor
+d) desventura
+e) tristeza
+(Respuesta: d)
+
+29. IGNOTO
+a) notable
+b) conocido
+c) fama
+d) ignaro
+e) popular
+(Respuesta: b)
+
+30. HEDIONDO
+a) agradable
+b) fragante
+c) oloroso
+d) balsámico
+e) delicioso
+(Respuesta: b)
+
+31. HALAGAR
+a) encomiar
+b) vituperio
+c) crítica
+d) desagradar
+e) despreciar
+(Respuesta: d)
+
+32. FORTUITO
+a) previsible
+b) accidental
+c) posible
+d) deliberado
+e) casual
+(Respuesta: d)
+
+33. GANDUL
+a) trabajador
+b) holgazán
+c) soporte
+d) ordenado
+e) disperso
+(Respuesta: a)
+
+34. FÚTIL
+a) inútil
+b) fácil
+c) importante
+d) insensato
+e) irrelevante
+(Respuesta: c)
+
+35. FRUGALIDAD
+a) avidez
+b) gula
+c) desmesura
+d) abundancia
+e) plenitud
+(Respuesta: b)
+
+36. FURTIVO
+a) sigiloso
+b) notorio
+c) escondido
+d) conocimiento
+e) irrelevante
+(Respuesta: b)
+
+37. FILÁNTROPO
+a) envidioso
+b) modesto
+c) tacaño
+d) misántropo
+e) mezquino
+(Respuesta: d)
+
+38. FERAZ
+a) desértico
+b) abandonado
+c) yerto
+d) desolado
+e) improductivo
+(Respuesta: e)
+
+39. FELONÍA
+a) lealtad
+b) honradez
+c) ingenuidad
+d) santidad
+e) bondad
+(Respuesta: a)
+
+40. ENCOMIAR
+a) halagar
+b) denegar
+c) insultar
+d) negar
+e) citar
+(Respuesta: b)
+
+41. ENALTECER
+a) hundir
+b) atacar
+c) perorar
+d) desconocer
+e) calumniar
+(Respuesta: e)
+
+42. ENAJENABLE
+a) comparable
+b) advertible
+c) hurtable
+d) incorruptible
+e) inalienable
+(Respuesta: e)
+
+43. DÍSCOLO
+a) cuerdo
+b) sensato
+c) educado
+d) amable
+e) dócil
+(Respuesta: e)
+
+44. DEROGAR
+a) disponer
+b) anunciar
+c) ordenar
+d) promulgar
+e) abrogar
+(Respuesta: d)
+
+45. CONTRAER
+a) dilatar
+b) ampliar
+c) extender
+d) abarcar
+e) reducir
+(Respuesta: a)
+
+46. CEÑIR
+a) quitar
+b) desatar
+c) enmarcar
+d) apartar
+e) ajustar
+(Respuesta: b)
+
+47. CERTIDUMBRE
+a) virtud
+b) astucia
+c) necesidad
+d) contingencia
+e) casualidad
+(Respuesta: e)
+
+48. MAGNIFICENCIA
+a) cruel
+b) perverso
+c) desalmado
+d) malvado
+e) canallada
+(Respuesta: e)
+
+49. APRENDIZ
+a) hábil
+b) mañoso
+c) diestro
+d) viejo
+e) experto
+(Respuesta: e)
+
+50. AFINCARSE
+a) enrolarse
+b) dirigirse
+c) desorientarse
+d) desarraigarse
+e) asentarse
+(Respuesta: d)
+
+51. DIFAMAR
+a) elevar
+b) elogiar
+c) deslumbrar
+d) enajenar
+e) denigrar
+(Respuesta: b)
+
+52. HASTIAR
+a) entretener
+b) sonreír
+c) conversar
+d) jugar
+e) aburrir
+(Respuesta: a)
+
+53. RACIOCINIO
+a) intuición
+b) percepción
+c) sentimiento
+d) adivinación
+e) enajenación
+(Respuesta: a)
+
+54. YUGO
+a) voluntad
+b) sumisión
+c) atadura
+d) libertad
+e) cencerro
+(Respuesta: d)
+
+55. PARCO
+a) pobre
+b) hablador
+c) sobrio
+d) locuaz
+e) vehemente
+(Respuesta: d)
+
+56. OSTENSIBLE
+a) secreto
+b) transparente
+c) invisible
+d) complicado
+e) valioso
+(Respuesta: a)
+
+57. PRECLARO
+a) limitado
+b) morón
+c) ilustre
+d) común
+e) brillante
+(Respuesta: d)
+
+58. PERTINAZ
+a) oportuno
+b) voluble
+c) veraz
+d) constante
+e) impertinente
+(Respuesta: b)
+
+59. PERCATADO
+a) juzgado
+b) estimado
+c) inadvertido
+d) ordenado
+e) considerado
+(Respuesta: c)
+
+60. SUMISO
+a) salvaje
+b) obediente
+c) dictadura
+d) díscolo
+e) autoridad
+(Respuesta: d)
+
+61. RALEAR
+a) abundar
+b) oscurecer
+c) engrandecer
+d) escasear
+e) cambiar
+(Respuesta: a)
+
+62. PUSILANIMIDAD
+a) firmeza
+b) finura
+c) valentía
+d) vulgaridad
+e) modestia
+(Respuesta: c)
+
+63. SUTILEZA
+a) mentira
+b) velocidad
+c) suspicacia
+d) simpleza
+e) astucia
+(Respuesta: d)
+
+64. RECÓNDITO
+a) cercano
+b) superficial
+c) expuesto
+d) contiguo
+e) permitido
+(Respuesta: c)
+
+65. VITUPERIO
+a) ventaja
+b) premio
+c) insulto
+d) incentivo
+e) elogio
+(Respuesta: e)
+
+66. VELEIDOSO
+a) constante
+b) inconstante
+c) necio
+d) terco
+e) permeable
+(Respuesta: a)
+
+67. TRÉMULO
+a) osado
+b) orgulloso
+c) calmado
+d) alegre
+e) firme
+(Respuesta: c)
+
+68. VIGILIA
+a) cansancio
+b) alerta
+c) sueño
+d) serenidad
+e) preocupación
+(Respuesta: c)
+
+69. VOCIFERAR
+a) decir
+b) hablar
+c) disminuir
+d) susurrar
+e) gritar
+(Respuesta: d)
+
+70. AMBIGUO
+a) evidente
+b) único
+c) preciso
+d) monolítico
+e) confuso
+(Respuesta: c)
+
+71. ASENSO
+a) desaprobación
+b) descenso
+c) afirmación
+d) sensitivo
+e) consenso
+(Respuesta: a)
+
+72. APRENSIVO
+a) lento
+b) ignorancia
+c) olvidadizo
+d) nervioso
+e) valiente
+(Respuesta: e)
+
+73. ALCURNIA
+a) sencillez
+b) plebe
+c) prole
+d) demencia
+e) vulgo
+(Respuesta: c)
+
+74. AUSTERO
+a) rico
+b) dispendioso
+c) dilapidador
+d) oneroso
+e) severo
+(Respuesta: c)
+
+75. SOLAZAR
+a) gozar
+b) aburrir
+c) tensar
+d) desagradar
+e) relajar
+(Respuesta: b)
+
+76. RESPONSABILIZAR
+a) eximir
+b) juzgar
+c) restituir
+d) acusar
+e) perdonar
+(Respuesta: a)
+
+77. AFRENTAR
+a) reseñar
+b) alabar
+c) hablar
+d) contradecir
+e) conjeturar
+(Respuesta: b)
+
+78. TEMEROSO
+a) apocado
+b) osado
+c) delicado
+d) honrado
+e) indeciso
+(Respuesta: b)
+
+79. INSALUBRE
+a) nocivo
+b) indemne
+c) saludable
+d) salado
+e) sabroso
+(Respuesta: c)
+
+80. MERMAR
+a) elevar
+b) sublevar
+c) cautelar
+d) dimensionar
+e) acrecer
+(Respuesta: e)
+
+81. OBLITERAR
+a) hollar
+b) saturar
+c) horadar
+d) profanar
+e) obturar
+(Respuesta: c)
+
+82. DENIGRAR
+a) ascender
+b) alabar
+c) conocer
+d) respetar
+e) blanquear
+(Respuesta: b)
+
+83. DESALIÑADO
+a) lacónico
+b) negligente
+c) exquisito
+d) atildado
+e) cuidadoso
+(Respuesta: d)
+
+84. BISOÑO
+a) adulto
+b) joven
+c) avezado
+d) experimentado
+e) moreno
+(Respuesta: d)
+
+85. ACIERTO
+a) aberración
+b) errar
+c) falta
+d) dolencia
+e) caída
+(Respuesta: a)
+
+86. ALEATORIO
+a) azaroso
+b) probable
+c) variable
+d) determinado
+e) independencia
+(Respuesta: d)
+
+87. CAPACITAR
+a) abrogar
+b) negar
+c) abolir
+d) anular
+e) maltratar
+(Respuesta: d)
+
+88. LOABLE
+a) abominable
+b) apartable
+c) execrar
+d) detestar
+e) autorizar
+(Respuesta: a)
+
+89. DESAMPARO
+a) resguardado
+b) cuidado
+c) refugiado
+d) abrigo
+e) cubierto
+(Respuesta: b)
+
+90. ESCLAVIZAR
+a) absolver
+b) manumitir
+c) eximir
+d) exonerar
+e) aflojar
+(Respuesta: b)
+
+91. INCULPAR
+a) acusar
+b) culpar
+c) eximir
+d) tolerar
+e) conceder
+(Respuesta: c)
+
+92. VENTURA
+a) fortuna
+b) hecho
+c) incidente
+d) accidente
+e) suceso
+(Respuesta: d)
+
+93. OCUPACIÓN
+a) hastío
+b) fastidio
+c) aburrimiento
+d) recreado
+e) vocación
+(Respuesta: c)
+
+94. COLOFÓN
+a) eximio
+b) génesis
+c) prefacio
+d) predilección
+e) inicio
+(Respuesta: c)
+
+95. HONRA
+a) pifia
+b) rechifla
+c) afrenta
+d) vejado
+e) molestia
+(Respuesta: c)
+
+96. ALARGAR
+a) achicar
+b) acortar
+c) breve
+d) reducir
+e) disminuir
+(Respuesta: b)
+
+97. ACTUAL
+a) remoto
+b) lejano
+c) anacrónico
+d) desusado
+e) retirado
+(Respuesta: c)
+
+98. CASTIGAR
+a) defender
+b) proteger
+c) probar
+d) recompensar
+e) acariciar
+(Respuesta: d)
+
+99. SILENTE
+a) verbo
+b) radical
+c) bullicioso
+d) agravante
+e) deferente
+(Respuesta: c)
+
+100. IRRESOLUTO
+a) dubitativo
+b) fungoso
+c) irreverente
+d) disolvente
+e) decidido
+(Respuesta: e)
+  `,
+
+  "Ejemplo3 - Agrega tu banco": `
+1. Esta es una pregunta de ejemplo. Reemplaza este banco por tus propias preguntas.
 a) Alternativa A
 b) Alternativa B
 c) Alternativa C
@@ -3243,7 +4045,7 @@ d) Alternativa D
 e) Alternativa E
 (Respuesta: a)
   `,
-
+  
   "Ejemplo4 - Agrega tu banco": `
 1. Esta es una pregunta de ejemplo. Reemplaza este banco por tus propias preguntas.
 a) Alternativa A
