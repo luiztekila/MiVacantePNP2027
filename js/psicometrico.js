@@ -2,9 +2,10 @@
   const $ = id => document.getElementById(id);
   const letras = ["A", "B", "C", "D", "E"];
   const formas = ["circle", "triangle", "square", "diamond", "pentagon", "hexagon"];
+  const forms = formas;
   const colores = ["#17251e", "#ffffff", "#8b9890"];
   let banco = [], indice = 0, buenas = 0, malas = 0, resueltas = new Set(), intentosPregunta = 0;
-const forms = formas;
+
   function figura(shape, fill, rotation=0, size=1, count=1) { return {shape, fill, rotation, size, count}; }
   function crearBanco() {
     const preguntas = [];
