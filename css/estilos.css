@@ -41,3 +41,5 @@ footer{text-align:center;color:#6d7772;font-size:12px;padding:20px}
 .sesion-bar{margin-left:auto;display:flex;align-items:center;gap:12px;font-size:12px}
 .btn-cerrar-sesion{background:transparent;border:1px solid #d8b45a;color:#fff;border-radius:7px;padding:8px 10px;font-weight:700;cursor:pointer}
 @media(max-width:700px){.sesion-bar{margin-left:0;width:100%;justify-content:space-between}}
+
+.modulo-psico{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:17px 19px;margin:0 0 22px;border:1px solid #c6d8cc;border-left:5px solid #0b3d2e;border-radius:11px;background:#f2f8f4}.modulo-psico strong{display:block;color:#0b3d2e;font-size:16px;margin-bottom:5px}.modulo-psico span{font-size:13px;color:#596b60}@media(max-width:600px){.modulo-psico{align-items:flex-start;flex-direction:column}.modulo-psico .btn{width:100%;text-align:center;justify-content:center}}
