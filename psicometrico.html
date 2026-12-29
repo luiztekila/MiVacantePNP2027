@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b3d2e"><title>Razonamiento psicométrico | Simulador PNP</title>
+  <link rel="stylesheet" href="css/estilos.css"><link rel="stylesheet" href="css/psicometrico.css">
+</head>
+<body>
+<header class="topbar"><div class="brand"><div class="shield">PNP</div><div><h1>Entrenador para POSTULANTES PNP</h1><span>Práctica de razonamiento psicométrico</span></div><div class="sesion-bar"><span id="usuarioSesion">Sesión iniciada</span><button id="btnCerrarSesion" class="btn-cerrar-sesion" type="button">Cerrar sesión</button></div></div></header>
+<main class="container">
+  <section id="inicioPsico" class="card">
+    <div class="hero"><span class="badge">MÓDULO DE ENTRENAMIENTO</span><h2>Razonamiento psicométrico</h2><p>Entrena tu capacidad de reconocer secuencias, patrones, rotaciones y relaciones entre figuras.</p></div>
+    <div class="psico-resumen"><div><strong>100</strong><span>Preguntas ilustradas</span></div><div><strong>5</strong><span>Alternativas por pregunta</span></div><div><strong>∞</strong><span>Intentos hasta acertar</span></div></div>
+    <div class="nota-educativa">Las preguntas son ejercicios originales de práctica y no corresponden a un examen oficial ni garantizan que aparezcan en una evaluación de la PNP.</div>
+    <div class="acciones"><a class="btn secundario enlace-btn" href="principal.html">Volver al menú principal</a><button id="btnIniciarPsico" class="btn principal">Comenzar las 100 preguntas</button></div>
+  </section>
+  <section id="examenPsico" class="card oculto">
+    <div class="exam-header"><div><span class="badge">RAZONAMIENTO PSICOMÉTRICO</span><h2 id="enunciadoPsico">¿Qué figura continúa la secuencia?</h2></div><div class="stats"><span>Pregunta <b id="nroPsico">1</b>/100</span><span>Buenas: <b id="buenasPsico">0</b></span><span>Intentos incorrectos: <b id="malasPsico">0</b></span></div></div>
+    <div class="progress"><div id="progresoPsico"></div></div>
+    <p class="instruccion-psico" id="instruccionPsico">Observa el patrón y selecciona la figura que continúa.</p>
+    <div id="figuraPregunta" class="figura-pregunta" aria-label="Ilustración de la pregunta"></div>
+    <h3 class="titulo-alternativas">Selecciona una alternativa:</h3><div id="opcionesPsico" class="opciones-psico"></div>
+    <div id="mensajePsico" class="mensaje oculto" role="status" aria-live="polite"></div>
+    <div class="acciones"><button id="btnAnteriorPsico" class="btn secundario">Anterior</button><button id="btnSiguientePsico" class="btn principal" disabled>Siguiente</button><button id="btnTerminarPsico" class="btn finalizar">Finalizar</button></div>
+    <div class="acciones"><a href="principal.html" class="btn secundario enlace-btn">Salir al menú principal</a></div>
+  </section>
+  <section id="resultadoPsico" class="card oculto"><div class="resultado"><h2>Resultado del entrenamiento</h2><div id="porcentajePsico" class="resultado-numero">0%</div><p id="resumenPsico"></p><div class="resultado-grid"><div><strong id="totalBuenasPsico">0</strong><span>Preguntas resueltas</span></div><div><strong id="totalIntentosPsico">0</strong><span>Intentos incorrectos</span></div><div><strong>100</strong><span>Total de preguntas</span></div></div><p class="nota-educativa">Una pregunta se considera resuelta cuando encuentras la alternativa correcta. Los intentos incorrectos se contabilizan por separado.</p><div class="acciones"><button id="btnReiniciarPsico" class="btn principal">Volver a practicar</button><a href="principal.html" class="btn secundario enlace-btn">Menú principal</a></div></div></section>
+</main><footer>Simulador de estudio PNP · Uso educativo</footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="js/supabase-config.js"></script><script src="js/auth.js"></script><script src="js/psicometrico.js"></script>
+</body></html>
